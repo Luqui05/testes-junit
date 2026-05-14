@@ -1,0 +1,48 @@
+package br.com.lucasribeiro.calendario;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import org.junit.jupiter.api.BeforeEach;
+
+public class CalendarioTest {
+    
+    private Calendario calendario;
+
+    @BeforeEach
+    void setUp() {
+        calendario = new Calendario();
+    }
+
+
+    // 1. Por quantidade de parâmetros
+
+    @Test
+    void deveRetornarMesCorrenteDoAnoAtualQuandoNenhumParametroForPassado() {
+        String resultado = calendario.getCalendario();
+        assertNotNull(resultado);
+    }
+
+    @Test
+    void deveRetornarTodosOsMesesDoAnoQuandoApenasOAnoForPassado() {
+        String resultado = calendario.getCalendario("2026");
+        assertNotNull(resultado);
+        assertTrue(resultado.contains("2026"));
+    }
+
+    @Test
+    void deveRetornarCalendarioDoMesEspecificoQuandoMesEAnoForemPassados() {
+        String resultado = calendario.getCalendario("5", "2026");
+        assertNotNull(resultado);
+        assertTrue(resultado.contains("2026"));
+    }
+
+    @Test
+    void deveIgnorarParametrosExcedentesEExibirCalendarioCorretamente() {
+        String resultado = calendario.getCalendario("6", "2026", "1", "2", "3", "4");
+        assertNotNull(resultado);
+        assertTrue(resultado.contains("2026"));
+    }
+}
