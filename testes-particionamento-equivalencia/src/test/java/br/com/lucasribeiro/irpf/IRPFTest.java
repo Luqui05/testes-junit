@@ -1,0 +1,25 @@
+package br.com.lucasribeiro.irpf;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+public class IRPFTest {
+
+    private IRPF irpf;
+
+    @BeforeEach
+    void setUp() {
+        irpf = new IRPF();
+    }
+
+    @Test
+    void deveLancarExcecaoQuandoSalarioForNegativo() {
+        Exception exception = assertThrows(IllegalArgumentException.class, () -> {
+            irpf.calcular(-500.00);
+        });
+        assertEquals("Valor inválido: salário não pode ser negativo", exception.getMessage());
+    }
+}
