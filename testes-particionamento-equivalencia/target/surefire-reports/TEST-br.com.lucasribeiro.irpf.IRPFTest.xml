@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="br.com.lucasribeiro.irpf.IRPFTest" time="0.045" tests="6" errors="5" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="br.com.lucasribeiro.irpf.IRPFTest" time="0.037" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="BR"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\lucas\AppData\Local\Temp\surefire12405680010159221304\surefirebooter-20260514160745411_3.jar C:\Users\lucas\AppData\Local\Temp\surefire12405680010159221304 2026-05-14T16-07-45_328-jvmRun1 surefire-20260514160745411_1tmp surefire_0-20260514160745411_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\lucas\AppData\Local\Temp\surefire9111810185873246525\surefirebooter-20260514161340053_3.jar C:\Users\lucas\AppData\Local\Temp\surefire9111810185873246525 2026-05-14T16-13-39_971-jvmRun1 surefire-20260514161340053_1tmp surefire_0-20260514161340053_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="test" value="IRPFTest"/>
     <property name="surefire.test.class.path" value="C:\IFPR\4ano\testes-junit\testes-particionamento-equivalencia\target\test-classes;C:\IFPR\4ano\testes-junit\testes-particionamento-equivalencia\target\classes;C:\Users\lucas\.m2\repository\junit\junit\4.11\junit-4.11.jar;C:\Users\lucas\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\lucas\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\lucas\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\lucas\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\lucas\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\lucas\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\lucas\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\lucas\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\lucas\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\lucas\AppData\Local\Temp\surefire12405680010159221304\surefirebooter-20260514160745411_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\lucas\AppData\Local\Temp\surefire9111810185873246525\surefirebooter-20260514161340053_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.2+10-LTS"/>
@@ -61,66 +61,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="deveRetornarImpostoDaSegundaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.015">
-    <error message="Método não implementado" type="java.lang.UnsupportedOperationException"><![CDATA[java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial(IRPFTest.java:33)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-]]></error>
-  </testcase>
-  <testcase name="deveRetornarImpostoDaTerceiraFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001">
-    <error message="Método não implementado" type="java.lang.UnsupportedOperationException"><![CDATA[java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaTerceiraFaixaSalarial(IRPFTest.java:38)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-]]></error>
-  </testcase>
-  <testcase name="deveLancarExcecaoQuandoSalarioForNegativo" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.005">
-    <failure message="Unexpected exception type thrown, expected: &lt;java.lang.IllegalArgumentException&gt; but was: &lt;java.lang.UnsupportedOperationException&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.UnsupportedOperationException>
-	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
-	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
-	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
-	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo(IRPFTest.java:20)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-Caused by: java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.lambda$0(IRPFTest.java:21)
-	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
-	... 6 more
-]]></failure>
-  </testcase>
-  <testcase name="deveRetornarImpostoDaQuintaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001">
-    <error message="Método não implementado" type="java.lang.UnsupportedOperationException"><![CDATA[java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuintaFaixaSalarial(IRPFTest.java:48)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-]]></error>
-  </testcase>
-  <testcase name="deveRetornarImpostoDaQuartaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001">
-    <error message="Método não implementado" type="java.lang.UnsupportedOperationException"><![CDATA[java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuartaFaixaSalarial(IRPFTest.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-]]></error>
-  </testcase>
-  <testcase name="deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001">
-    <error message="Método não implementado" type="java.lang.UnsupportedOperationException"><![CDATA[java.lang.UnsupportedOperationException: Método não implementado
-	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa(IRPFTest.java:28)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-]]></error>
-  </testcase>
+  <testcase name="deveRetornarImpostoDaSegundaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.014"/>
+  <testcase name="deveRetornarImpostoDaTerceiraFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001"/>
+  <testcase name="deveLancarExcecaoQuandoSalarioForNegativo" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001"/>
+  <testcase name="deveRetornarImpostoDaQuintaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001"/>
+  <testcase name="deveRetornarImpostoDaQuartaFaixaSalarial" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.001"/>
+  <testcase name="deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa" classname="br.com.lucasribeiro.irpf.IRPFTest" time="0.0"/>
 </testsuite>
