@@ -1,6 +1,7 @@
 package br.com.lucasribeiro.calendario;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -122,5 +123,25 @@ public class CalendarioTest {
             calendario.getCalendario("13", "2026");
         });
         assertEquals("Mês inválido", exception.getMessage());
+    }
+
+    // 4. Reforma do Calendário Gregoriano
+
+    @Test
+    void deveConsiderarAReformaGregorianaEliminandoDezDiasEmSetembroDe1752() {
+        String resultado = calendario.getCalendario("9", "1752");
+        assertNotNull(resultado);
+        
+        assertTrue(resultado.contains(" 1  2  3  4 15 16"));
+        assertFalse(resultado.contains(" 5 "));
+    }
+
+    @Test
+    void deveExibirMesDeOutubroDe1752Normalmente() {
+        String resultado = calendario.getCalendario("10", "1752");
+        assertNotNull(resultado);
+        
+        assertTrue(resultado.contains(" 1  2  3  4  5  6 ")); 
+        assertTrue(resultado.contains("1752"));
     }
 }
