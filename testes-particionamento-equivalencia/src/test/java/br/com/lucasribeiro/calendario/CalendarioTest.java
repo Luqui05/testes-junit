@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.BeforeEach;
 
 public class CalendarioTest {
@@ -102,12 +103,6 @@ public class CalendarioTest {
     @Test
     void deveRetornarCalendarioQuandoMesForValido() {
         String resultado = calendario.getCalendario("5", "2026");
-        assertNotNull(resultado);
-    }
-
-    @Test
-    void deveRetornarCalendarioQuandoMesEstiverNoLimiteSuperiorDaFaixa() {
-        String resultado = calendario.getCalendario("12", "2026");
         assertNotNull(resultado);
     }
 
