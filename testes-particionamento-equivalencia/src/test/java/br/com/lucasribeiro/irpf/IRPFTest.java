@@ -27,4 +27,9 @@ public class IRPFTest {
     void deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa() {
         assertEquals(0.00, irpf.calcular(1903.98), 0.01);
     }
+
+    @Test
+    void deveRetornarImpostoDaSegundaFaixaSalarial() {
+        assertEquals(44.70, irpf.calcular(2500.00), 0.01);
+    }
 }

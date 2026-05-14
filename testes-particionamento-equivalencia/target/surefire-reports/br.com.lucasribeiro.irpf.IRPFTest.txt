@@ -1,8 +1,16 @@
 -------------------------------------------------------------------------------
 Test set: br.com.lucasribeiro.irpf.IRPFTest
 -------------------------------------------------------------------------------
-Tests run: 2, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 0.037 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
-br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo -- Time elapsed: 0.018 s <<< FAILURE!
+Tests run: 3, Failures: 1, Errors: 2, Skipped: 0, Time elapsed: 0.048 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial -- Time elapsed: 0.021 s <<< ERROR!
+java.lang.UnsupportedOperationException: Método não implementado
+	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial(IRPFTest.java:33)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo -- Time elapsed: 0.005 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.UnsupportedOperationException>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
@@ -18,7 +26,7 @@ Caused by: java.lang.UnsupportedOperationException: Método não implementado
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
 	... 6 more
 
-br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa -- Time elapsed: 0.001 s <<< ERROR!
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa -- Time elapsed: 0.002 s <<< ERROR!
 java.lang.UnsupportedOperationException: Método não implementado
 	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
 	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa(IRPFTest.java:28)
