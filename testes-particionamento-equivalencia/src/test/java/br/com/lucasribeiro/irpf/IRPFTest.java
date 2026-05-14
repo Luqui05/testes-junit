@@ -22,4 +22,9 @@ public class IRPFTest {
         });
         assertEquals("Valor inválido: salário não pode ser negativo", exception.getMessage());
     }
+
+    @Test
+    void deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa() {
+        assertEquals(0.00, irpf.calcular(1903.98), 0.01);
+    }
 }

@@ -1,20 +1,28 @@
 -------------------------------------------------------------------------------
 Test set: br.com.lucasribeiro.irpf.IRPFTest
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.034 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
-br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo -- Time elapsed: 0.019 s <<< FAILURE!
+Tests run: 2, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 0.037 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
+br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo -- Time elapsed: 0.018 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.UnsupportedOperationException>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
 	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3115)
-	at br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo(IRPFTest.java:22)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveLancarExcecaoQuandoSalarioForNegativo(IRPFTest.java:20)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 Caused by: java.lang.UnsupportedOperationException: Método não implementado
 	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
-	at br.com.lucasribeiro.irpf.IRPFTest.lambda$deveLancarExcecaoQuandoSalarioForNegativo$0(IRPFTest.java:23)
+	at br.com.lucasribeiro.irpf.IRPFTest.lambda$0(IRPFTest.java:21)
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
 	... 6 more
+
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Método não implementado
+	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa(IRPFTest.java:28)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 
