@@ -1,11 +1,19 @@
 -------------------------------------------------------------------------------
 Test set: br.com.lucasribeiro.irpf.IRPFTest
 -------------------------------------------------------------------------------
-Tests run: 3, Failures: 1, Errors: 2, Skipped: 0, Time elapsed: 0.048 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
-br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial -- Time elapsed: 0.021 s <<< ERROR!
+Tests run: 6, Failures: 1, Errors: 5, Skipped: 0, Time elapsed: 0.045 s <<< FAILURE! -- in br.com.lucasribeiro.irpf.IRPFTest
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial -- Time elapsed: 0.015 s <<< ERROR!
 java.lang.UnsupportedOperationException: Método não implementado
 	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
 	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaSegundaFaixaSalarial(IRPFTest.java:33)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaTerceiraFaixaSalarial -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Método não implementado
+	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaTerceiraFaixaSalarial(IRPFTest.java:38)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
@@ -26,7 +34,23 @@ Caused by: java.lang.UnsupportedOperationException: Método não implementado
 	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
 	... 6 more
 
-br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa -- Time elapsed: 0.002 s <<< ERROR!
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuintaFaixaSalarial -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Método não implementado
+	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuintaFaixaSalarial(IRPFTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuartaFaixaSalarial -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Método não implementado
+	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
+	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarImpostoDaQuartaFaixaSalarial(IRPFTest.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa -- Time elapsed: 0.001 s <<< ERROR!
 java.lang.UnsupportedOperationException: Método não implementado
 	at br.com.lucasribeiro.irpf.IRPF.calcular(IRPF.java:6)
 	at br.com.lucasribeiro.irpf.IRPFTest.deveRetornarIsentoQuandoSalarioForAteAMaximaDaPrimeiraFaixa(IRPFTest.java:28)
