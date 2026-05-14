@@ -81,4 +81,46 @@ public class CalendarioTest {
         });
         assertEquals("Ano inválido", exception.getMessage());
     }
+
+    // 3. Por Mês
+
+    @Test
+    void deveLancarExcecaoQuandoMesForAbaixoDaFaixaPermitida() {
+        Exception exception = assertThrows(IllegalArgumentException.class, () -> {
+            calendario.getCalendario("0", "2026");
+        });
+        assertEquals("Mês inválido", exception.getMessage());
+    }
+
+    @Test
+    void deveRetornarCalendarioQuandoMesEstiverNoLimiteInferiorDaFaixa() {
+        String resultado = calendario.getCalendario("1", "2026");
+        assertNotNull(resultado);
+    }
+
+    @Test
+    void deveRetornarCalendarioQuandoMesForValido() {
+        String resultado = calendario.getCalendario("5", "2026");
+        assertNotNull(resultado);
+    }
+
+    @Test
+    void deveRetornarCalendarioQuandoMesEstiverNoLimiteSuperiorDaFaixa() {
+        String resultado = calendario.getCalendario("12", "2026");
+        assertNotNull(resultado);
+    }
+
+    @Test
+    void deveRetornarCalendarioQuandoMesEstiverNoLimiteSuperiorDaFaixa() {
+        String resultado = calendario.getCalendario("12", "2026");
+        assertNotNull(resultado);
+    }
+
+    @Test
+    void deveLancarExcecaoQuandoMesForAcimaDaFaixaPermitida() {
+        Exception exception = assertThrows(IllegalArgumentException.class, () -> {
+            calendario.getCalendario("13", "2026");
+        });
+        assertEquals("Mês inválido", exception.getMessage());
+    }
 }
