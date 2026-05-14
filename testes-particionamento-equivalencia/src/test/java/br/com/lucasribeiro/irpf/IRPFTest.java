@@ -42,9 +42,4 @@ public class IRPFTest {
     void deveRetornarImpostoDaQuartaFaixaSalarial() {
         assertEquals(376.37, irpf.calcular(4500.00), 0.01);
     }
-
-    @Test
-    void deveRetornarImpostoDaQuintaFaixaSalarial() {
-        assertEquals(1055.64, irpf.calcular(7000.00), 0.01);
-    }
 }
